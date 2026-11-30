@@ -73,7 +73,17 @@ df = pd.DataFrame({
 st.scatter_chart(df, x="Customers", y="Sales")
 
 fig, ax = plt.subplots()
-ax.plot(df["Customers"], df["Sales"])
+
+ax.plot(
+    df["Customers"],
+    df["Sales"],
+    marker="o",
+    label="Sales"
+)
+
+ax.set_title("Sales by Customers")
 ax.set_xlabel("Customers")
 ax.set_ylabel("Sales")
+ax.legend()
+
 st.pyplot(fig)
