@@ -96,5 +96,5 @@ df = pd.DataFrame({
 total_sales = df["Sales"].sum()
 st.metric("Total Sales", total_sales)
 
-
+st.sidebar.header("Filters")
 st.sidebar.write("Hello")
