@@ -113,3 +113,18 @@ if selected == "About":
 
 if selected == "Contact":
     st.title(f"Welcome to the {selected} page.")
+
+
+
+
+
+
+
+months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
+          "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+sales = np.random.randint(5000, 20000, 12)
+expenses = np.random.randint(3000, 15000, 12)
+df = pd.DataFrame({"Months": months,
+					"Sales": sales, 
+					"Expenses": expenses})
+st.dataframe(df)
