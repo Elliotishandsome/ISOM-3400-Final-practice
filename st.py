@@ -74,5 +74,6 @@ st.scatter_chart(df, x="Customers", y="Sales")
 
 fig, ax = plt.subplots()
 ax.plot(df["Customers"], df["Sales"])
-
+ax.set_xlabel("Customers")
+ax.set_ylabel("Sales")
 st.pyplot(fig)
