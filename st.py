@@ -50,4 +50,4 @@ revenue = {
 }
 selected_quarter = st.selectbox("Select a quarter", 
 ["Q1", "Q2", "Q3", "Q4"])
-st.write(f"Revenue: ${revenue["selected_quarter"]}M")
+st.write(f"Revenue: ${revenue[selected_quarter]}M")
