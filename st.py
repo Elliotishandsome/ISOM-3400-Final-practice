@@ -137,8 +137,8 @@ df = pd.DataFrame({"Months": months,
 					"Expenses": expenses})
 st.dataframe(df)
 
-st.sidebar
+
 with st.sidebar:
-    selected_months = st.multiselect("Select Months", months)
+    selected_months = st.multiselect("Select Months", months, months)
     filtered_data = df[df["Months"].isin(selected_months)]
 st.dataframe(filtered_data)
