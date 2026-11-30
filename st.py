@@ -28,3 +28,6 @@ with tab1:
         "Q3": 1.3,
         "Q4": 1.6
     })
+
+with tab2:
+     st.write("Good product quality", "Bad product quality", "Good outlook")
