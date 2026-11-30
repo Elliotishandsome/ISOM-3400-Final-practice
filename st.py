@@ -55,3 +55,7 @@ st.write(f"Revenue: ${revenue[selected_quarter]}M")
 st.bar_chart({
     "Revenue (in M$)": [1.2, 1.5, 1.3, 1.6]
 })
+
+
+if st.button("Show Motivation"):
+   st.success("Keep pushing for growth!")
