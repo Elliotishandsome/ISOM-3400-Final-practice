@@ -30,4 +30,6 @@ with tab1:
     })
 
 with tab2:
-     st.write("Good product quality", "Bad product quality", "Good outlook")
+     st.write("Good product quality")
+     st.write("Bad product quality")
+     st.write("Good outlook")
