@@ -104,3 +104,5 @@ with st.sidebar:
         options=["Home", "About", "Contact"],
         default_index=0
     )
+if selected == "Home":
+    st.title(f"Welcome to the {selected} page.")
