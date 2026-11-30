@@ -87,3 +87,10 @@ ax.set_ylabel("Sales")
 ax.legend()
 
 st.pyplot(fig)
+
+df = pd.DataFrame({
+    "Sales": [200, 350, 500],
+    "Customers": [10, 20, 30]
+})
+total_sales = df["Sales"].sum()
+st.metric("Total Sales", total_sales)
