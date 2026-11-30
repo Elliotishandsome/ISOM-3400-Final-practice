@@ -57,5 +57,11 @@ st.bar_chart({
 })
 
 
+
+
 if st.button("Show Motivation"):
    st.success("Keep pushing for growth!")
+
+sales_data = [200, 350, 300, 450]
+st.area_chart(sales_data)
+
