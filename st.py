@@ -33,3 +33,6 @@ with tab2:
      st.write("Good product quality")
      st.write("Bad product quality")
      st.write("Good outlook")
+
+with st.expander("More Information"):
+    st.write("Data collected via surveys and reports.")
