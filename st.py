@@ -1,6 +1,7 @@
 import streamlit as st
 import pandas as pd
 import matplotlib.pyplot as plt
+from streamlit_option_menu import option_menu
 
 df = pd.DataFrame({
     "Product": ["A", "B", "C"],
@@ -94,3 +95,6 @@ df = pd.DataFrame({
 })
 total_sales = df["Sales"].sum()
 st.metric("Total Sales", total_sales)
+
+
+st.sidebar.write("Hello")
