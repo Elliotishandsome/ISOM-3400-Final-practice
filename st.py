@@ -15,3 +15,16 @@ st.dataframe(edited_data)
 col1, col2 = st.columns(2)
 col1.metric("Sales", 50000)
 col2.metric("Expenses", 30000)
+
+tab1, tab2, tab3 = st.tabs([
+    "Sales Data",
+    "Customer Insights",
+    "Market Trends"
+])
+with tab1:
+      st.write({
+        "Q1": 1.2,
+        "Q2": 1.5,
+        "Q3": 1.3,
+        "Q4": 1.6
+    })
