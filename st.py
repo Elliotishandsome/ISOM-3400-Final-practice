@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 import matplotlib.pyplot as plt
 from streamlit_option_menu import option_menu
-
+import numpy as np
 df = pd.DataFrame({
     "Product": ["A", "B", "C"],
     "Sales": [150, 300, 450]
