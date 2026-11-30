@@ -105,4 +105,4 @@ with st.sidebar:
         default_index=0
     )
 if selected == "Home":
-    st.title(f"Welcome to the {selected} page.")
+    st.sidebar.title(f"Welcome to the {selected} page.")
