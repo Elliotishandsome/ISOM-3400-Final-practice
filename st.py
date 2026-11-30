@@ -65,3 +65,8 @@ if st.button("Show Motivation"):
 sales_data = [200, 350, 300, 450]
 st.area_chart(sales_data)
 
+df = pd.DataFrame({
+    "Sales": [200, 350, 500],
+    "Customers": [10, 20, 30]
+})
+st.scatter_chart(df, x="Customers", y="Sales")
