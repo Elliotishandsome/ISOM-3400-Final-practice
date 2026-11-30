@@ -105,11 +105,11 @@ with st.sidebar:
     icons=["1-circle-fill", "2-circle-fill", "3-circle-fill"],
     menu_icon="emoji-smile-fill",
     default_index=0）
-    if selected == "Home":
-        st.title(f"Welcome to the {selected} page.")
+if selected == "Home":
+    st.title(f"Welcome to the {selected} page.")
 
-    if selected == "About":
-        st.title(f"Welcome to the {selected} page.")
+if selected == "About":
+    st.title(f"Welcome to the {selected} page.")
 
-    if selected == "Contact":
-        st.title(f"Welcome to the {selected} page.")
+if selected == "Contact":
+    st.title(f"Welcome to the {selected} page.")
