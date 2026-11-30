@@ -12,6 +12,6 @@ edited_data = st.data_editor(df)
 st.subheader("Edited result")
 st.dataframe(edited_data)
 
-col1, col2 = st.colunms(2)
+col1, col2 = st.columns(2)
 col1.header("Sales")
 col2.header("Expenses")
