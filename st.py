@@ -98,6 +98,7 @@ st.metric("Total Sales", total_sales)
 
 st.sidebar.header("Filters")
 st.sidebar.write("Hello")
+with st.sidebar:
 selected = option_menu(
     menu_title="Menu",
     options=["Home", "About", "Contact"],
