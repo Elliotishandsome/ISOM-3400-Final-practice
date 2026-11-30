@@ -128,3 +128,17 @@ df = pd.DataFrame({"Months": months,
 					"Sales": sales, 
 					"Expenses": expenses})
 st.dataframe(df)
+months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
+          "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+sales = np.random.randint(5000, 20000, 12)
+expenses = np.random.randint(3000, 15000, 12)
+df = pd.DataFrame({"Months": months,
+					"Sales": sales, 
+					"Expenses": expenses})
+st.dataframe(df)
+
+st.sidebar
+with st.sidebar:
+    selected_months = st.multiselect("Select Months", months)
+    filtered_data = df[df["Months"].isin(selected_months)]
+st.dataframe(filtered_data)
