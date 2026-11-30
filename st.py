@@ -41,3 +41,13 @@ placeholder = st.empty()
 
 placeholder.write("Loading data...")
 placeholder.write("Data loading complete!")
+
+revenue = {
+    "Q1": 1.2,
+    "Q2": 1.5,
+    "Q3": 1.3,
+    "Q4": 1.6
+}
+selected_quarter = st.selectbox("Select a quarter", 
+["Q1", "Q2", "Q3", "Q4"])
+st.write(f"Revenue: ${revenue["selected_quarter"]}M")
