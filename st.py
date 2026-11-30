@@ -36,3 +36,8 @@ with tab2:
 
 with st.expander("More Information"):
     st.write("Data collected via surveys and reports.")
+
+placeholder = st.empty()
+
+placeholder.write("Loading data...")
+placeholder.write("Data loading complete!")
